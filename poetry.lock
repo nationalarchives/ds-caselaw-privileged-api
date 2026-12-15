@@ -38,7 +38,6 @@ files = [
 
 [package.dependencies]
 idna = ">=2.8"
-typing_extensions = {version = ">=4.16.0", markers = "python_version < \"3.15\""}
 
 [package.extras]
 trio = ["trio (>=0.32.0)"]
@@ -1392,5 +1391,5 @@ standard = ["httptools (>=0.8.0)", "python-dotenv (>=0.13)", "pyyaml (>=5.1)", "
 
 [metadata]
 lock-version = "2.1"
-python-versions = "==3.14.8"
-content-hash = "950b084e8b1efb2a679929db62f3977e97d78e68e3c6a9b34d6e2c0900549c29"
+python-versions = "==3.15.2"
+content-hash = "65e9c324e4fab351ddff55828975c4e236e9455132a4acc2c3ad2f50b362e22d"
