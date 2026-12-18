@@ -1391,5 +1391,5 @@ standard = ["httptools (>=0.8.0)", "python-dotenv (>=0.13)", "pyyaml (>=5.1)", "
 
 [metadata]
 lock-version = "2.1"
-python-versions = "==3.15.2"
-content-hash = "36ba3b380a8d7bda92df89818cb2c4ac0cdc0b5b1b6d07cd620c320920665da7"
+python-versions = "==3.15.3"
+content-hash = "69b1949344778599ee7ee0804e30854ab940f92a7c63e59c3ed40f0dd7b5ab26"
