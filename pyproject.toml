@@ -21,7 +21,7 @@ requests = {extras = ["use-chardet-on-py3"], version = "==2.34.2"}
 requests-toolbelt = "==1.0.0"
 lxml = "==6.2.1"
 httpx = "==0.29.0"
-uvicorn = "==0.57.0"
+uvicorn = "==0.58.0"
 rollbar = "1.5.0"
 
 [tool.poetry.group.dev.dependencies]
