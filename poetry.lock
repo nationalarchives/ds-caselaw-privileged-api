@@ -84,14 +84,14 @@ crt = ["awscrt (==0.38.0)"]
 
 [[package]]
 name = "certifi"
-version = "2026.7.22"
+version = "2026.11.20"
 description = "Python package for providing Mozilla's CA Bundle."
 optional = false
 python-versions = ">=3.7"
 groups = ["main"]
 files = [
-    {file = "certifi-2026.7.22-py3-none-any.whl", hash = "sha256:62f22742b58a1a33014a2b6b706588a8d7e2a88ae7bd1a6ebe8c992928483775"},
-    {file = "certifi-2026.7.22.tar.gz", hash = "sha256:741e2c3b351ddf169a738da9f2c048608ff7f2c5cc02f1ebc6b118bb090d5d55"},
+    {file = "certifi-2026.11.20-py3-none-any.whl", hash = "sha256:7422df25243767b9877031a2248cb14d09ddac9beee846f4cef3d5c9191d488f"},
+    {file = "certifi-2026.11.20.tar.gz", hash = "sha256:af1cb240a8133f105aa52684a3a3258339d7f2fd0bd4e2812698ff5cf5588c4e"},
 ]
 
 [[package]]
@@ -388,19 +388,19 @@ testing = ["coverage[toml] (>=5.0a4)", "pytest (>=4.6.11)", "setuptools (>=71.0.
 
 [[package]]
 name = "ds-caselaw-marklogic-api-client"
-version = "50.0.1"
+version = "52.1.1"
 description = "An API client for interacting with the underlying data in Find Caselaw."
 optional = false
 python-versions = "<4.0.0,>=3.12.0"
 groups = ["main"]
 files = [
-    {file = "ds_caselaw_marklogic_api_client-50.0.1-py3-none-any.whl", hash = "sha256:943a7653a3abe59430f25ed644182650d4d90f17e2c53bb2742c473ddf5319c0"},
-    {file = "ds_caselaw_marklogic_api_client-50.0.1.tar.gz", hash = "sha256:211106c9df79dd6d520a2e682475a832893a8b0ef1af51648dac5f292f971f17"},
+    {file = "ds_caselaw_marklogic_api_client-52.1.1-py3-none-any.whl", hash = "sha256:9c766090989bbf70fd2d00e73b1b7de446be30572171c0030864173642cca513"},
+    {file = "ds_caselaw_marklogic_api_client-52.1.1.tar.gz", hash = "sha256:16515e5909748c343afa0e8d7423aa442ae52ec3f926d7ad65dbad2fa9ca9f37"},
 ]
 
 [package.dependencies]
 boto3 = ">=1.43.3,<2.0.0"
-certifi = ">=2026.7.22,<2026.8.0"
+certifi = ">=2026.11.20,<2026.12.0"
 charset-normalizer = ">=3.0.0,<4.0.0"
 defusedxml = ">=0.7.1,<0.8.0"
 django-environ = ">=0.12.0"
@@ -1380,4 +1380,4 @@ standard = ["httptools (>=0.8.0)", "python-dotenv (>=0.13)", "pyyaml (>=5.1)", "
 [metadata]
 lock-version = "2.1"
 python-versions = "==3.15.3"
-content-hash = "9f6b0d1a161a6766b63a39b96de71dfeeaff9c884c2eabece2847381695be75f"
+content-hash = "5faead753cf77aaed289fd30a944339e55ad0ed374feaea45d9d4a2d34f45532"
